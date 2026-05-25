@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import axios from "axios";
 
-const API = "http://localhost:5000";
+const API = "https://empolyee-7bml.onrender.com/";
 
 export default function Departments() {
   const [departments, setDepartments] = useState([]);

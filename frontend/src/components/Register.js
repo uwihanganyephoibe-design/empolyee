@@ -2,7 +2,7 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import axios from "axios";
 
-const API = "http://localhost:5000";
+const API = "https://empolyee-7bml.onrender.com/";
 
 export default function Register() {
   const [user_name, setUserName] = useState("");
