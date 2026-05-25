@@ -1,0 +1,162 @@
+body {
+  margin: 0;
+  background: #f4f6f8;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+
+.page {
+  padding: 24px;
+}
+
+.center-page {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.form-box {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 24px;
+  width: 320px;
+}
+
+.topbar {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.topbar h1,
+.form-box h2 {
+  margin: 0;
+}
+
+.topbar-actions {
+  align-items: center;
+  display: flex;
+  gap: 10px;
+}
+
+.welcome-text {
+  color: #1769aa;
+  font-weight: bold;
+}
+
+.menu {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.menu a,
+.topbar a,
+button {
+  background: #1769aa;
+  border: 0;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  display: inline-block;
+  margin: 3px;
+  padding: 10px 14px;
+  text-decoration: none;
+}
+
+button:hover,
+.menu a:hover,
+.topbar a:hover {
+  background: #0f4f82;
+}
+
+.secondary-button {
+  background: #5f6b76;
+}
+
+.secondary-button:hover {
+  background: #46515c;
+}
+
+input,
+select {
+  border: 1px solid #bbb;
+  border-radius: 5px;
+  box-sizing: border-box;
+  margin: 6px 0;
+  padding: 10px;
+  width: 100%;
+}
+
+.form-row {
+  align-items: center;
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+  max-width: 560px;
+}
+
+.form-row button {
+  height: 40px;
+}
+
+.form-grid {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  margin-bottom: 12px;
+}
+
+.message {
+  color: #1769aa;
+  font-weight: bold;
+}
+
+table {
+  background: white;
+  border-collapse: collapse;
+  margin-top: 14px;
+  width: 100%;
+}
+
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 9px;
+  text-align: left;
+}
+
+th {
+  background: #e9eef3;
+}
+
+.summary {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  margin-bottom: 20px;
+}
+
+.summary div {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 16px;
+}
+
+.summary h3 {
+  margin: 0;
+}
+
+@media print {
+  .no-print {
+    display: none;
+  }
+
+  body {
+    background: white;
+  }
+}
